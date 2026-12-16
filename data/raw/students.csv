@@ -1,0 +1,11 @@
+student_id,name,age,department,email,marks
+101,Abhishek,21,Computer Science,abhishek@gmail.com,85
+102,Rahul,22,Information Technology,rahul@gmail.com,78
+103,Arun,21,Artificial Intelligence,arun@gmail.com,92
+104,Priya,20,Computer Science,priya@gmail.com,88
+105,Anjali,22,Information Technology,anjali@gmail.com,76
+106,,21,Computer Science,missing@gmail.com,65
+107,Kiran,23,Artificial Intelligence,kiran@gmail.com,91
+108,Rahul,22,Information Technology,rahul@gmail.com,78
+109,Vishnu,24,Computer Science,vishnu@gmail.com,
+110,Meera,21,Artificial Intelligence,meera@gmail.com,95
